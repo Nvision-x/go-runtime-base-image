@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # base tag is written inline: Dependabot drops FROM lines whose tag is an ARG
-FROM alpine:3.24 AS runtime
+FROM alpine:3.25 AS runtime
 # apk upgrade: base-layer fixes (openssl/musl/busybox) land between alpine point releases
 RUN apk upgrade --no-cache \
     && apk add --no-cache ca-certificates tzdata curl \
